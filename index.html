@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch The Word — Social Issues</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER (ngoài game) -->
+  <header class="page-header">
+    <h1>⚡ CATCH <span class="accent">THE WORD</span> ⚡</h1>
+    <p class="subtitle">Unit 9 • Social Issues • Vocabulary Arcade</p>
+  </header>
+
+  <!-- KHU GAME: 2 layer chồng lên nhau -->
+  <div class="game-stage">
+    <!-- Layer 1: Three.js cyberpunk background (dưới) -->
+    <div id="bg-3d"></div>
+
+    <!-- Layer 2: Phaser game canvas (trên, trong suốt) -->
+    <div id="game-2d"></div>
+
+    <!-- Layer 3: CSS glow overlay (decorative, không bắt click) -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <footer class="page-footer">
+    <span class="key">←</span> <span class="key">→</span> or move mouse to catch •
+    Catch the word that matches the definition at the top
+  </footer>
+
+  <!-- Three.js r149 (UMD) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+
+  <!-- Phaser 3.70 -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+
+  <!-- Data + Config -->
+  <script src="js/data/vocabulary.js"></script>
+  <script src="js/config.js"></script>
+
+  <!-- Three.js background -->
+  <script src="js/background3d.js"></script>
+
+  <!-- Phaser scenes -->
+  <script src="js/scenes/BootScene.js"></script>
+  <script src="js/scenes/MenuScene.js"></script>
+  <script src="js/scenes/GameScene.js"></script>
+  <script src="js/scenes/ResultScene.js"></script>
+
+  <!-- Entry -->
+  <script src="js/main.js"></script>
+</body>
+</html>
